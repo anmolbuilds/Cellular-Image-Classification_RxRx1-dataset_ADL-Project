@@ -1,0 +1,24 @@
+{
+  "run": "final_efficientnet_b2_RPE",
+  "description": "RPE specialist fine-tuned from the final model",
+  "profile": "full",
+  "backbone": "efficientnet_b2",
+  "cell_types": [
+    "RPE"
+  ],
+  "img_size": 512,
+  "n_params_M": 9.018722,
+  "train_wells": 7887,
+  "val_wells": 1108,
+  "epochs": 8,
+  "train_time_min": 3.821981640656789,
+  "best_epoch_val_acc": 0.5640794223826715,
+  "acc_site1_noTTA": 0.4981949458483754,
+  "acc_2sites_noTTA": 0.5640794223826715,
+  "acc_2sites_TTA": 0.5712996389891697,
+  "acc_2sites_TTA_groupmask": 0.7247292418772563,
+  "acc_2sites_TTA_groupmask_hungarian": 0.8754512635379061,
+  "plate_group_assignment_correct": 1.0,
+  "acc_raw_RPE": 0.5712996389891697,
+  "acc_final_RPE": 0.8754512635379061
+}

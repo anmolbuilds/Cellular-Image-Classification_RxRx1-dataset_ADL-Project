@@ -1,0 +1,24 @@
+{
+  "run": "final_efficientnet_b2_HEPG2",
+  "description": "HEPG2 specialist fine-tuned from the final model",
+  "profile": "full",
+  "backbone": "efficientnet_b2",
+  "cell_types": [
+    "HEPG2"
+  ],
+  "img_size": 512,
+  "n_params_M": 9.018722,
+  "train_wells": 7888,
+  "val_wells": 1106,
+  "epochs": 8,
+  "train_time_min": 3.674062633514404,
+  "best_epoch_val_acc": 0.5578661844484629,
+  "acc_site1_noTTA": 0.5036166365280289,
+  "acc_2sites_noTTA": 0.5578661844484629,
+  "acc_2sites_TTA": 0.5669077757685352,
+  "acc_2sites_TTA_groupmask": 0.6754068716094033,
+  "acc_2sites_TTA_groupmask_hungarian": 0.9041591320072333,
+  "plate_group_assignment_correct": 1.0,
+  "acc_raw_HEPG2": 0.5669077757685352,
+  "acc_final_HEPG2": 0.9041591320072333
+}

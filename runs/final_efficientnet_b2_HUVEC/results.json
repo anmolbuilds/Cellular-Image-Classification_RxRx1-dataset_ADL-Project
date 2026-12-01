@@ -1,0 +1,24 @@
+{
+  "run": "final_efficientnet_b2_HUVEC",
+  "description": "HUVEC specialist fine-tuned from the final model",
+  "profile": "full",
+  "backbone": "efficientnet_b2",
+  "cell_types": [
+    "HUVEC"
+  ],
+  "img_size": 512,
+  "n_params_M": 9.018722,
+  "train_wells": 19448,
+  "val_wells": 1108,
+  "epochs": 8,
+  "train_time_min": 9.134057382742563,
+  "best_epoch_val_acc": 0.7545126353790613,
+  "acc_site1_noTTA": 0.7084837545126353,
+  "acc_2sites_noTTA": 0.7545126353790613,
+  "acc_2sites_TTA": 0.7824909747292419,
+  "acc_2sites_TTA_groupmask": 0.868231046931408,
+  "acc_2sites_TTA_groupmask_hungarian": 0.9864620938628159,
+  "plate_group_assignment_correct": 1.0,
+  "acc_raw_HUVEC": 0.7824909747292419,
+  "acc_final_HUVEC": 0.9864620938628159
+}

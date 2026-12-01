@@ -1,0 +1,20 @@
+Run,Description,Backbone,Profile,1 site,+ 2 sites,+ TTA (8x),+ plate-group mask,+ Hungarian
+abl_0_plain,"Plain: global norm, softmax, no controls, no aug",efficientnet_b2,quick,16.48%,20.47%,24.49%,35.78%,53.39%
+abl_1_platenorm,+ per-plate normalisation,efficientnet_b2,quick,22.62%,26.75%,32.14%,47.49%,61.04%
+abl_2_controls,+ control wells as extra classes,efficientnet_b2,quick,25.19%,30.52%,36.41%,50.88%,66.70%
+abl_3_aug,+ augmentation,efficientnet_b2,quick,20.70%,24.70%,26.05%,40.34%,68.33%
+abl_4_arcface,+ ArcFace head,efficientnet_b2,quick,17.74%,21.24%,21.90%,34.31%,60.02%
+abl_5_film,+ cell-type FiLM (full recipe),efficientnet_b2,quick,20.18%,23.27%,24.15%,37.97%,62.57%
+cmp_convnext_tiny,ConvNeXt-Tiny,convnext_tiny,quick,26.70%,30.56%,31.40%,45.69%,62.57%
+cmp_densenet121,DenseNet-121,densenet121,quick,18.69%,22.48%,23.77%,36.09%,60.34%
+cmp_effb0,EfficientNet-B0,efficientnet_b0,quick,18.28%,21.17%,22.48%,36.19%,63.66%
+cmp_effb2,EfficientNet-B2,efficientnet_b2,quick,20.84%,24.20%,25.37%,38.98%,63.07%
+cmp_resnet50,ResNet-50,resnet50,quick,19.26%,23.41%,24.51%,38.94%,59.16%
+final_efficientnet_b2,"Final model: efficientnet_b2, 512px, full recipe",efficientnet_b2,full,51.22%,56.43%,57.77%,69.93%,86.07%
+final_efficientnet_b2_HEPG2,HEPG2 specialist fine-tuned from the final model,efficientnet_b2,full,50.36%,55.79%,56.69%,67.54%,90.42%
+final_efficientnet_b2_HUVEC,HUVEC specialist fine-tuned from the final model,efficientnet_b2,full,70.85%,75.45%,78.25%,86.82%,98.65%
+final_efficientnet_b2_RPE,RPE specialist fine-tuned from the final model,efficientnet_b2,full,49.82%,56.41%,57.13%,72.47%,87.55%
+final_efficientnet_b2_U2OS,U2OS specialist fine-tuned from the final model,efficientnet_b2,full,39.71%,47.56%,47.74%,63.54%,80.42%
+final_efficientnet_b2_ensemble,Final model + 4 cell-type specialists,ensemble,full,,,60.18%,72.03%,89.10%
+norm_image,Per-image normalisation,efficientnet_b2,quick,16.16%,19.57%,19.71%,33.07%,59.41%
+norm_negctrl,Negative-control normalisation,efficientnet_b2,quick,15.15%,18.40%,18.62%,27.47%,48.58%

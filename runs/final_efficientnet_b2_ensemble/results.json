@@ -1,0 +1,26 @@
+{
+  "run": "final_efficientnet_b2_ensemble",
+  "description": "Final model + 4 cell-type specialists",
+  "profile": "full",
+  "backbone": "ensemble",
+  "n_params_M": NaN,
+  "train_time_min": NaN,
+  "ckpts": [
+    "/workspace/rxrx1/runs/final_efficientnet_b2/best.pt",
+    "/workspace/rxrx1/runs/final_efficientnet_b2_HEPG2/best.pt",
+    "/workspace/rxrx1/runs/final_efficientnet_b2_HUVEC/best.pt",
+    "/workspace/rxrx1/runs/final_efficientnet_b2_RPE/best.pt",
+    "/workspace/rxrx1/runs/final_efficientnet_b2_U2OS/best.pt"
+  ],
+  "acc_2sites_TTA": 0.6018058690744921,
+  "acc_2sites_TTA_groupmask": 0.7203160270880361,
+  "acc_2sites_TTA_groupmask_hungarian": 0.8909706546275395,
+  "acc_raw_HEPG2": 0.5786618444846293,
+  "acc_final_HEPG2": 0.9059674502712477,
+  "acc_raw_HUVEC": 0.7888086642599278,
+  "acc_final_HUVEC": 0.9819494584837545,
+  "acc_raw_RPE": 0.5767148014440433,
+  "acc_final_RPE": 0.8826714801444043,
+  "acc_raw_U2OS": 0.4629963898916967,
+  "acc_final_U2OS": 0.7933212996389891
+}

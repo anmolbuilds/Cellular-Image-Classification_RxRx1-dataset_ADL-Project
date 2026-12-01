@@ -1,0 +1,24 @@
+{
+  "run": "final_efficientnet_b2_U2OS",
+  "description": "U2OS specialist fine-tuned from the final model",
+  "profile": "full",
+  "backbone": "efficientnet_b2",
+  "cell_types": [
+    "U2OS"
+  ],
+  "img_size": 512,
+  "n_params_M": 9.018722,
+  "train_wells": 2711,
+  "val_wells": 1108,
+  "epochs": 8,
+  "train_time_min": 1.36911647717158,
+  "best_epoch_val_acc": 0.4756317689530686,
+  "acc_site1_noTTA": 0.3971119133574007,
+  "acc_2sites_noTTA": 0.4756317689530686,
+  "acc_2sites_TTA": 0.47743682310469315,
+  "acc_2sites_TTA_groupmask": 0.6353790613718412,
+  "acc_2sites_TTA_groupmask_hungarian": 0.8041516245487365,
+  "plate_group_assignment_correct": 1.0,
+  "acc_raw_U2OS": 0.47743682310469315,
+  "acc_final_U2OS": 0.8041516245487365
+}

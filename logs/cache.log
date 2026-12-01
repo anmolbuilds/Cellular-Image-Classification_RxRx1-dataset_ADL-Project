@@ -1,0 +1,6 @@
+# started 2026-11-30 22:25:47
+# /usr/bin/python3 scripts/build_cache.py --data /workspace/rxrx1/data --cache /root/rxrx1_storage/cache --size 256 --workers 16 && /usr/bin/python3 scripts/build_cache.py --data /workspace/rxrx1/data --cache /root/rxrx1_storage/cache --size 512 --workers 16
+/root/rxrx1_storage/cache/train_256_index.csv exists, skipping train
+/root/rxrx1_storage/cache/test_256_index.csv exists, skipping test
+/root/rxrx1_storage/cache/train_512_index.csv exists, skipping train
+/root/rxrx1_storage/cache/test_512_index.csv exists, skipping test

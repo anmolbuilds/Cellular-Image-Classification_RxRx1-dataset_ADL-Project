@@ -1,0 +1,28 @@
+# Dataset and pre-decoded image cache (tens of GB, download with scripts/download_kaggle.sh)
+data/
+cache/
+*.zip
+kaggle.json
+
+# Model checkpoints and large arrays
+*.pt
+*.pth
+*.ckpt
+*.npy
+*.npz
+runs/queue.json
+
+# Python / Jupyter clutter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+Untitled*.ipynb
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Transient training progress files
+runs/*/progress.json

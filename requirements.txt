@@ -1,0 +1,13 @@
+torch>=2.1
+timm>=0.9
+opencv-python-headless
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+tabulate
+python-docx
+python-pptx
+pillow
+kaggle

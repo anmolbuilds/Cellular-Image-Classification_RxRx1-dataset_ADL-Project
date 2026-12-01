@@ -1,0 +1,6 @@
+Model,Params (M),Train time (min),Val acc (raw),Val acc (final)
+ResNet-50,25.2,6.4,24.51%,59.16%
+DenseNet-121,8.1,9.1,23.77%,60.34%
+EfficientNet-B0,5.3,6.5,22.48%,63.66%
+EfficientNet-B2,9.0,7.5,25.37%,63.07%
+ConvNeXt-Tiny,28.8,8.4,31.40%,62.57%

@@ -1,0 +1,194 @@
+# started 2026-12-01 12:05:37
+# /usr/bin/python3 run_experiments.py --data /workspace/rxrx1/data --cache /root/rxrx1_storage/cache --out /workspace/rxrx1/runs --group normalisation
+[abl_3_aug] already finished, loading results
+[io] using 256px image cache in /root/rxrx1_storage/cache
+[data] train treatment wells 36517, control wells 6343, test wells 19899
+[data] experiments: train 33, test 18; plates [np.int64(1), np.int64(2), np.int64(3), np.int64(4)]; label example 'sirna_250' -> class 246
+[data] well types: {'treatment': 36517, 'positive_control': 6097, 'negative_control': 246}
+[leak] 4 siRNA groups, sizes [277, 277, 277, 277], unseen siRNAs 0
+[norm_image] train wells 37934  val wells 4430  device cuda
+[loader] using threads for data loading (16 workers)
+[norm_image] resumed at epoch 7
+  ep 7 step 0/592 loss 8.348  elapsed 0.1 min, epoch ETA 60.3 min
+  ep 7 step 100/592 loss 8.648  elapsed 0.3 min, epoch ETA 1.4 min
+  ep 7 step 200/592 loss 9.009  elapsed 0.4 min, epoch ETA 0.8 min
+  ep 7 step 300/592 loss 8.859  elapsed 0.6 min, epoch ETA 0.6 min
+  ep 7 step 400/592 loss 8.897  elapsed 0.8 min, epoch ETA 0.4 min
+  ep 7 step 500/592 loss 8.748  elapsed 1.0 min, epoch ETA 0.2 min
+[norm_image] epoch=7  train_loss=8.719  train_acc_margin=0.1187  lr=8.769e-05  epoch_time_s=68.64  img_per_s=551.9  val_acc=0.1722  val_loss=4.514
+  ep 8 step 0/592 loss 8.414  elapsed 0.0 min, epoch ETA 7.3 min
+  ep 8 step 100/592 loss 8.501  elapsed 0.1 min, epoch ETA 0.7 min
+  ep 8 step 200/592 loss 8.446  elapsed 0.3 min, epoch ETA 0.7 min
+  ep 8 step 300/592 loss 8.727  elapsed 0.5 min, epoch ETA 0.5 min
+  ep 8 step 400/592 loss 8.581  elapsed 0.7 min, epoch ETA 0.3 min
+  ep 8 step 500/592 loss 7.463  elapsed 0.9 min, epoch ETA 0.2 min
+[norm_image] epoch=8  train_loss=8.257  train_acc_margin=0.136  lr=5.177e-05  epoch_time_s=62.41  img_per_s=607.1  val_acc=0.1777  val_loss=4.538
+  ep 9 step 0/592 loss 7.207  elapsed 0.0 min, epoch ETA 7.8 min
+  ep 9 step 100/592 loss 8.411  elapsed 0.2 min, epoch ETA 1.0 min
+  ep 9 step 200/592 loss 8.521  elapsed 0.4 min, epoch ETA 0.8 min
+  ep 9 step 300/592 loss 8.950  elapsed 0.6 min, epoch ETA 0.6 min
+  ep 9 step 400/592 loss 7.691  elapsed 0.7 min, epoch ETA 0.3 min
+  ep 9 step 500/592 loss 8.100  elapsed 0.9 min, epoch ETA 0.2 min
+[norm_image] epoch=9  train_loss=7.898  train_acc_margin=0.1515  lr=2.381e-05  epoch_time_s=66.4  img_per_s=570.6  val_acc=0.1912  val_loss=4.388
+  ep 10 step 0/592 loss 7.572  elapsed 0.0 min, epoch ETA 5.2 min
+  ep 10 step 100/592 loss 8.287  elapsed 0.2 min, epoch ETA 0.8 min
+  ep 10 step 200/592 loss 7.441  elapsed 0.3 min, epoch ETA 0.7 min
+  ep 10 step 300/592 loss 7.987  elapsed 0.5 min, epoch ETA 0.5 min
+  ep 10 step 400/592 loss 8.043  elapsed 0.7 min, epoch ETA 0.4 min
+  ep 10 step 500/592 loss 7.804  elapsed 0.9 min, epoch ETA 0.2 min
+[norm_image] epoch=10  train_loss=7.664  train_acc_margin=0.1591  lr=6.076e-06  epoch_time_s=63.52  img_per_s=596.5  val_acc=0.1957  val_loss=4.384
+  ep 11 step 0/592 loss 7.313  elapsed 0.0 min, epoch ETA 10.3 min
+  ep 11 step 100/592 loss 7.611  elapsed 0.2 min, epoch ETA 1.0 min
+  ep 11 step 200/592 loss 6.866  elapsed 0.4 min, epoch ETA 0.8 min
+  ep 11 step 300/592 loss 8.082  elapsed 0.6 min, epoch ETA 0.6 min
+  ep 11 step 400/592 loss 7.053  elapsed 0.7 min, epoch ETA 0.4 min
+  ep 11 step 500/592 loss 6.497  elapsed 0.9 min, epoch ETA 0.2 min
+[norm_image] epoch=11  train_loss=7.531  train_acc_margin=0.167  lr=0  epoch_time_s=67.01  img_per_s=565.4  val_acc=0.1896  val_loss=4.393
+{
+  "run": "norm_image",
+  "description": "Per-image normalisation",
+  "profile": "quick",
+  "backbone": "efficientnet_b2",
+  "cell_types": null,
+  "img_size": 256,
+  "n_params_M": 9.018722,
+  "train_wells": 37934,
+  "val_wells": 4430,
+  "epochs": 12,
+  "train_time_min": 15.336985723177593,
+  "best_epoch_val_acc": 0.19571106094808127,
+  "acc_site1_noTTA": 0.1616252821670429,
+  "acc_2sites_noTTA": 0.19571106094808127,
+  "acc_2sites_TTA": 0.19706546275395034,
+  "acc_2sites_TTA_groupmask": 0.3306997742663657,
+  "acc_2sites_TTA_groupmask_hungarian": 0.5941309255079007,
+  "plate_group_assignment_correct": 1.0,
+  "acc_raw_HEPG2": 0.23236889692585896,
+  "acc_final_HEPG2": 0.6265822784810127,
+  "acc_raw_HUVEC": 0.2283393501805054,
+  "acc_final_HUVEC": 0.8267148014440433,
+  "acc_raw_RPE": 0.22743682310469315,
+  "acc_final_RPE": 0.6137184115523465,
+  "acc_raw_U2OS": 0.10018050541516245,
+  "acc_final_U2OS": 0.3095667870036101
+}
+[io] using 256px image cache in /root/rxrx1_storage/cache
+[data] train treatment wells 36517, control wells 6343, test wells 19899
+[data] experiments: train 33, test 18; plates [np.int64(1), np.int64(2), np.int64(3), np.int64(4)]; label example 'sirna_250' -> class 246
+[data] well types: {'treatment': 36517, 'positive_control': 6097, 'negative_control': 246}
+[data] negative-control normalisation: 204 plates with controls
+[leak] 4 siRNA groups, sizes [277, 277, 277, 277], unseen siRNAs 0
+[norm_negctrl] train wells 37934  val wells 4430  device cuda
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+  ep 0 step 0/592 loss 10.778  elapsed 0.0 min, epoch ETA 5.7 min
+  ep 0 step 100/592 loss 10.456  elapsed 0.2 min, epoch ETA 1.0 min
+  ep 0 step 200/592 loss 9.862  elapsed 0.4 min, epoch ETA 0.8 min
+  ep 0 step 300/592 loss 9.885  elapsed 0.6 min, epoch ETA 0.6 min
+  ep 0 step 400/592 loss 9.754  elapsed 0.7 min, epoch ETA 0.3 min
+  ep 0 step 500/592 loss 10.010  elapsed 0.9 min, epoch ETA 0.2 min
+[norm_negctrl] epoch=0  train_loss=10.28  train_acc_margin=0.005279  lr=0.0003  epoch_time_s=65.83  img_per_s=575.6  val_acc=0.01625  val_loss=7.616
+  ep 1 step 0/592 loss 12.604  elapsed 0.0 min, epoch ETA 6.1 min
+  ep 1 step 100/592 loss 12.268  elapsed 0.2 min, epoch ETA 1.0 min
+  ep 1 step 200/592 loss 12.158  elapsed 0.3 min, epoch ETA 0.6 min
+  ep 1 step 300/592 loss 11.991  elapsed 0.5 min, epoch ETA 0.5 min
+  ep 1 step 400/592 loss 11.144  elapsed 0.7 min, epoch ETA 0.3 min
+  ep 1 step 500/592 loss 10.516  elapsed 0.9 min, epoch ETA 0.2 min
+[norm_negctrl] epoch=1  train_loss=11.7  train_acc_margin=0.01346  lr=0.0002939  epoch_time_s=64.68  img_per_s=585.7  val_acc=0.03679  val_loss=6.385
+  ep 2 step 0/592 loss 12.553  elapsed 0.0 min, epoch ETA 5.7 min
+  ep 2 step 100/592 loss 13.190  elapsed 0.2 min, epoch ETA 1.0 min
+  ep 2 step 200/592 loss 13.089  elapsed 0.4 min, epoch ETA 0.8 min
+  ep 2 step 300/592 loss 12.552  elapsed 0.6 min, epoch ETA 0.6 min
+  ep 2 step 400/592 loss 11.986  elapsed 0.8 min, epoch ETA 0.4 min
+  ep 2 step 500/592 loss 12.608  elapsed 0.9 min, epoch ETA 0.2 min
+[norm_negctrl] epoch=2  train_loss=12.66  train_acc_margin=0.02362  lr=0.0002762  epoch_time_s=65.69  img_per_s=576.7  val_acc=0.07833  val_loss=5.623
+  ep 3 step 0/592 loss 11.375  elapsed 0.0 min, epoch ETA 6.1 min
+  ep 3 step 100/592 loss 11.792  elapsed 0.2 min, epoch ETA 1.0 min
+  ep 3 step 200/592 loss 11.472  elapsed 0.4 min, epoch ETA 0.8 min
+  ep 3 step 300/592 loss 10.864  elapsed 0.5 min, epoch ETA 0.5 min
+  ep 3 step 400/592 loss 11.044  elapsed 0.7 min, epoch ETA 0.3 min
+  ep 3 step 500/592 loss 11.907  elapsed 0.9 min, epoch ETA 0.2 min
+[norm_negctrl] epoch=3  train_loss=11.39  train_acc_margin=0.04115  lr=0.0002482  epoch_time_s=65.99  img_per_s=574.1  val_acc=0.1  val_loss=5.375
+  ep 4 step 0/592 loss 11.075  elapsed 0.0 min, epoch ETA 5.9 min
+  ep 4 step 100/592 loss 10.044  elapsed 0.1 min, epoch ETA 0.7 min
+  ep 4 step 200/592 loss 11.362  elapsed 0.3 min, epoch ETA 0.6 min
+  ep 4 step 300/592 loss 9.651  elapsed 0.5 min, epoch ETA 0.5 min
+  ep 4 step 400/592 loss 10.863  elapsed 0.7 min, epoch ETA 0.3 min
+  ep 4 step 500/592 loss 10.017  elapsed 0.9 min, epoch ETA 0.2 min
+[norm_negctrl] epoch=4  train_loss=10.44  train_acc_margin=0.06052  lr=0.0002123  epoch_time_s=61.63  img_per_s=614.8  val_acc=0.1275  val_loss=5.028
+  ep 5 step 0/592 loss 9.475  elapsed 0.0 min, epoch ETA 6.4 min
+  ep 5 step 100/592 loss 9.813  elapsed 0.2 min, epoch ETA 1.0 min
+  ep 5 step 200/592 loss 9.497  elapsed 0.4 min, epoch ETA 0.8 min
+  ep 5 step 300/592 loss 9.695  elapsed 0.6 min, epoch ETA 0.6 min
+  ep 5 step 400/592 loss 10.148  elapsed 0.7 min, epoch ETA 0.3 min
+  ep 5 step 500/592 loss 8.794  elapsed 0.9 min, epoch ETA 0.2 min
+[norm_negctrl] epoch=5  train_loss=9.677  train_acc_margin=0.08219  lr=0.0001713  epoch_time_s=66.19  img_per_s=572.4  val_acc=0.1176  val_loss=5.255
+  ep 6 step 0/592 loss 10.434  elapsed 0.0 min, epoch ETA 6.4 min
+  ep 6 step 100/592 loss 9.019  elapsed 0.2 min, epoch ETA 1.0 min
+  ep 6 step 200/592 loss 9.999  elapsed 0.3 min, epoch ETA 0.6 min
+  ep 6 step 300/592 loss 9.876  elapsed 0.5 min, epoch ETA 0.5 min
+  ep 6 step 400/592 loss 9.229  elapsed 0.7 min, epoch ETA 0.3 min
+  ep 6 step 500/592 loss 8.548  elapsed 0.9 min, epoch ETA 0.2 min
+[norm_negctrl] epoch=6  train_loss=9.031  train_acc_margin=0.1023  lr=0.0001287  epoch_time_s=65.29  img_per_s=580.3  val_acc=0.1377  val_loss=4.984
+  ep 7 step 0/592 loss 8.130  elapsed 0.0 min, epoch ETA 5.9 min
+  ep 7 step 100/592 loss 8.469  elapsed 0.2 min, epoch ETA 0.9 min
+  ep 7 step 200/592 loss 8.226  elapsed 0.4 min, epoch ETA 0.7 min
+  ep 7 step 300/592 loss 8.242  elapsed 0.6 min, epoch ETA 0.6 min
+  ep 7 step 400/592 loss 9.346  elapsed 0.8 min, epoch ETA 0.4 min
+  ep 7 step 500/592 loss 8.704  elapsed 0.9 min, epoch ETA 0.2 min
+[norm_negctrl] epoch=7  train_loss=8.483  train_acc_margin=0.1224  lr=8.769e-05  epoch_time_s=64.8  img_per_s=584.7  val_acc=0.1693  val_loss=4.722
+  ep 8 step 0/592 loss 7.903  elapsed 0.0 min, epoch ETA 6.4 min
+  ep 8 step 100/592 loss 7.558  elapsed 0.2 min, epoch ETA 1.0 min
+  ep 8 step 200/592 loss 7.503  elapsed 0.4 min, epoch ETA 0.8 min
+  ep 8 step 300/592 loss 8.198  elapsed 0.5 min, epoch ETA 0.5 min
+  ep 8 step 400/592 loss 8.016  elapsed 0.7 min, epoch ETA 0.3 min
+  ep 8 step 500/592 loss 7.550  elapsed 0.9 min, epoch ETA 0.2 min
+[norm_negctrl] epoch=8  train_loss=8.037  train_acc_margin=0.1414  lr=5.177e-05  epoch_time_s=66.36  img_per_s=570.9  val_acc=0.1634  val_loss=4.816
+  ep 9 step 0/592 loss 6.828  elapsed 0.0 min, epoch ETA 8.1 min
+  ep 9 step 100/592 loss 8.468  elapsed 0.2 min, epoch ETA 0.7 min
+  ep 9 step 200/592 loss 7.998  elapsed 0.3 min, epoch ETA 0.7 min
+  ep 9 step 300/592 loss 8.490  elapsed 0.5 min, epoch ETA 0.5 min
+  ep 9 step 400/592 loss 7.960  elapsed 0.7 min, epoch ETA 0.3 min
+  ep 9 step 500/592 loss 7.920  elapsed 0.9 min, epoch ETA 0.2 min
+[norm_negctrl] epoch=9  train_loss=7.65  train_acc_margin=0.158  lr=2.381e-05  epoch_time_s=61.9  img_per_s=612.1  val_acc=0.184  val_loss=4.651
+  ep 10 step 0/592 loss 7.380  elapsed 0.0 min, epoch ETA 5.7 min
+  ep 10 step 100/592 loss 7.783  elapsed 0.2 min, epoch ETA 1.0 min
+  ep 10 step 200/592 loss 7.023  elapsed 0.4 min, epoch ETA 0.8 min
+  ep 10 step 300/592 loss 8.088  elapsed 0.6 min, epoch ETA 0.6 min
+  ep 10 step 400/592 loss 8.201  elapsed 0.7 min, epoch ETA 0.3 min
+  ep 10 step 500/592 loss 7.330  elapsed 0.9 min, epoch ETA 0.2 min
+[norm_negctrl] epoch=10  train_loss=7.412  train_acc_margin=0.1668  lr=6.076e-06  epoch_time_s=65.83  img_per_s=575.5  val_acc=0.1813  val_loss=4.68
+  ep 11 step 0/592 loss 6.992  elapsed 0.0 min, epoch ETA 6.0 min
+  ep 11 step 100/592 loss 7.378  elapsed 0.2 min, epoch ETA 1.0 min
+  ep 11 step 200/592 loss 6.711  elapsed 0.3 min, epoch ETA 0.7 min
+  ep 11 step 300/592 loss 7.257  elapsed 0.5 min, epoch ETA 0.5 min
+  ep 11 step 400/592 loss 7.086  elapsed 0.7 min, epoch ETA 0.3 min
+  ep 11 step 500/592 loss 7.124  elapsed 0.9 min, epoch ETA 0.2 min
+[norm_negctrl] epoch=11  train_loss=7.263  train_acc_margin=0.1731  lr=0  epoch_time_s=66.06  img_per_s=573.5  val_acc=0.1745  val_loss=4.741
+{
+  "run": "norm_negctrl",
+  "description": "Negative-control normalisation",
+  "profile": "quick",
+  "backbone": "efficientnet_b2",
+  "cell_types": null,
+  "img_size": 256,
+  "n_params_M": 9.018722,
+  "train_wells": 37934,
+  "val_wells": 4430,
+  "epochs": 12,
+  "train_time_min": 13.004182954629263,
+  "best_epoch_val_acc": 0.18397291196388263,
+  "acc_site1_noTTA": 0.15146726862302484,
+  "acc_2sites_noTTA": 0.18397291196388263,
+  "acc_2sites_TTA": 0.18623024830699775,
+  "acc_2sites_TTA_groupmask": 0.2747178329571106,
+  "acc_2sites_TTA_groupmask_hungarian": 0.48577878103837474,
+  "plate_group_assignment_correct": 0.75,
+  "acc_raw_HEPG2": 0.16907775768535263,
+  "acc_final_HEPG2": 0.31645569620253167,
+  "acc_raw_HUVEC": 0.29422382671480146,
+  "acc_final_HUVEC": 0.878158844765343,
+  "acc_raw_RPE": 0.1832129963898917,
+  "acc_final_RPE": 0.5965703971119134,
+  "acc_raw_U2OS": 0.0983754512635379,
+  "acc_final_U2OS": 0.15162454873646208
+}
