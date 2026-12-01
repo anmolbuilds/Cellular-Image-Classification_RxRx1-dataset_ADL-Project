@@ -1,7 +1,5 @@
 # RxRx1: Classifying Genetic Perturbations from Cell Images
 
-**Advanced Deep Learning course project, Anmol Raj**
-
 I built a deep learning pipeline for the [RxRx1 / Recursion Cellular Image Classification](https://www.kaggle.com/competitions/recursion-cellular-image-classification) dataset. Each sample is a six-channel fluorescence microscopy image of human cells, and the task is to predict which of **1,108 siRNAs** (gene knockdowns) was applied to the well. My final system, a 512 px EfficientNet-B2 plus four cell-type specialists with plate-structure post-processing, reaches **89.1% accuracy on held-out experiments**.
 
 ![Pipeline overview](reports/figures/pipeline.png)
